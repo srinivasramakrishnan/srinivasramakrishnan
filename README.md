@@ -1,18 +1,17 @@
-# Srinivas Ramakrishnan
+# Hi, I'm Srinivas 👋
 
-[![LinkedIn badge](https://img.shields.io/badge/LinkedIn-srinivasramakrishnan-blue)](https://www.linkedin.com/in/srinivasramakrishnan)
-[![Website badge](https://img.shields.io/badge/Website-https%3A%2F%2Fsrinivasramakrishnan.com-yellow)](https://www.srinivasramakrishnan.com)
-[![Twitter badge](https://img.shields.io/twitter/follow/sriiniivas?style=social)](https://twitter.com/sriiniivas) 
+I'm a Principal Product Manager at Adobe, where I'm building monetization experiences for all your favorite Adobe products, such as Photoshop, Acrobat, Firefly, etc. I care deeply about building products that are both technically sound and genuinely useful. 
 
-## My Profesional Side
+## What I'm exploring
 
-Product Management leader with 10+ years experience in scaling AI/ML-driven commerce and personalization platforms to deliver exceptional user experiences. 
+I'm a PM who thinks it's important to stay close to the technology. You'll find repos here from my ongoing exploration of LLMs, context, harnesses, agentic workflows, etc — working through the concepts that shape the products I build.
 
-## My Interests
+Right now I'm interested in:
 
-- Explore the world
-- Motorcycles
-- Photography
-- Learning new technologies
-- Hiking
-- Dogs
+- Low level and generic harnesses
+- Eval frameworks for AI-powered product features
+- Agentic workflows and products
+
+## Beyond work
+
+When I'm not thinking about products, I'm out exploring — on a motorcycle, on a trail, or with a camera. Big fan of dogs - have 2 of my own. Always curious about the next destination.
