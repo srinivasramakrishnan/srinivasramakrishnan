@@ -1,17 +1,17 @@
-# Hi, I'm Srinivas 👋
+# Thanks for stopping by! 
 
-I'm a Principal Product Manager at Adobe, where I'm building monetization experiences for all your favorite Adobe products, such as Photoshop, Acrobat, Firefly, etc. I care deeply about building products that are both technically sound and genuinely useful. 
+## About me
 
-## What I'm exploring
+Product Manager now, Engineer in the past. Dad. 2 Dogs. Motorcycles. 3D printer. 3D Modeling. Content creation.
 
-I'm a PM who thinks it's important to stay close to the technology. You'll find repos here from my ongoing exploration of LLMs, context, harnesses, agentic workflows, etc — working through the concepts that shape the products I build.
+Now into building agents to claim time back - for myself and others.
 
-Right now I'm interested in:
+## Repos that may interest you
 
-- Low level and generic harnesses
-- Eval frameworks for AI-powered product features
-- Agentic workflows and products
+[Toddler Toys and Tools](https://github.com/srinivasramakrishnan/toddler-toys-and-tools) Toys and Tools I designed based on research papers and 3D printed to keep my kid busy or learn better
 
-## Beyond work
+[Content Production Agent Team](https://github.com/srinivasramakrishnan/content-production-agent-team) A team of 10 AI agent skills that run Instagram and short-form content production from start to finish. Each skill has one clear job, like a small creative team.
 
-When I'm not thinking about products, I'm out exploring — on a motorcycle, on a trail, or with a camera. Big fan of dogs - have 2 of my own. Always curious about the next destination.
+[3D Printing Skills](https://github.com/srinivasramakrishnan/3d-printing-skills) Reusable agent skills for 3D printing workflows
+
+[Hearth Household Assistant](https://github.com/srinivasramakrishnan/hearth-household-assistant) List app that you can update via WhatsApp messages
