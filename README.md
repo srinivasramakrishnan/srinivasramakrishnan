@@ -2,9 +2,12 @@
 
 ## About me
 
-Product Manager now, Engineer in the past. Dad. 2 Dogs. Motorcycles. 3D printer. 3D Modeling. Content creation.
+What do I do: Product Manager now, Engineer in the past. 
+Personal: Dad. 2 Dogs. Motorcycles. 
+Hobbies: Motorcycles. 3D printer. 3D Modeling. Custom toy building. Content creation.
+PM skills and domains: Platform PM. Personalization. ML. Martech. AdTech. Analytics and Data Platforms. Marketing Attribution (MTA, MMM). 
 
-Now into building agents to claim time back - for myself and others.
+Now into building agents to claim time back - for myself and others and getting deeper into AI.
 
 ## Repos that may interest you
 
