@@ -19,6 +19,6 @@ Now into building agents to claim time back - for myself and others and getting 
 
 [Content Production Agent Team](https://github.com/srinivasramakrishnan/content-production-agent-team) A team of 10 AI agent skills that run Instagram and short-form content production from start to finish. Each skill has one clear job, like a small creative team.
 
-[3D Printing Skills](https://github.com/srinivasramakrishnan/3d-printing-skills) Reusable agent skills for 3D printing workflows
+[TinkerBuddy](https://github.com/srinivasramakrishnan/TinkerBuddy) End-to-end AI agent skill suite for going from idea and concept renders to multi-part CAD, electronics enclosures, Bambu Lab X2D slicing, and a continuous print-learnings loop
 
 [Hearth Household Assistant](https://github.com/srinivasramakrishnan/hearth-household-assistant) List app that you can update via WhatsApp messages
